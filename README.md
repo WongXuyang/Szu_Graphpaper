@@ -13,6 +13,11 @@
 - **间距参数**：25pt / 8pt
 - **建议纸张**：A4
 
+## 预览
+
+<img width="1054" height="689" alt="ScreenShot_2026-12-30_002147_977" src="https://github.com/user-attachments/assets/a0cf3e95-f29f-402d-b6da-5c108936921a" />
+
+
 ## 打印建议
 
 下载对应 PDF 后，使用 A4 纸按 **100% 原始比例**（实际大小）打印，避免缩放导致格距变化。
